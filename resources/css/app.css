@@ -9,6 +9,9 @@
     --color-purple: #d6a8fb;
     --color-purple-soft: #f0ddff;
     --color-mint: #aef1d2;
+    --color-thread-blue: #bfe9ff;
+    --color-thread-blue-hover: #a9ddf7;
+    --color-thread-black: #101820;
     --shadow-soft: 0 24px 60px rgba(17, 24, 32, 0.08);
 }
 
@@ -236,9 +239,9 @@ a {
 
 .add-card-button {
     min-height: 194px;
-    border: 2px dashed #9f78be;
+    border: 2px dashed var(--color-thread-black);
     border-radius: 14px;
-    background: var(--color-purple);
+    background: var(--color-thread-blue);
     color: var(--color-ink);
     display: flex;
     flex-direction: column;
@@ -246,6 +249,7 @@ a {
     justify-content: center;
     gap: 16px;
     font-weight: 600;
+    box-shadow: inset 0 0 0 4px rgba(255, 255, 255, 0.42), 0 0 0 3px rgba(16, 24, 32, 0.05);
 }
 
 .add-card-icon {
@@ -284,7 +288,8 @@ a {
 }
 
 .segmented-control button.active {
-    background: var(--color-purple);
+    border: 2px dashed var(--color-thread-black);
+    background: var(--color-thread-blue);
     color: var(--color-ink);
 }
 
@@ -494,15 +499,37 @@ a {
 }
 
 .btn-primary {
-    --bs-btn-bg: var(--color-purple);
-    --bs-btn-border-color: var(--color-purple);
+    --bs-btn-bg: var(--color-thread-blue);
+    --bs-btn-border-color: var(--color-thread-black);
     --bs-btn-color: var(--color-ink);
-    --bs-btn-hover-bg: #c28ff2;
-    --bs-btn-hover-border-color: #c28ff2;
+    --bs-btn-hover-bg: var(--color-thread-blue-hover);
+    --bs-btn-hover-border-color: var(--color-thread-black);
     --bs-btn-hover-color: var(--color-ink);
-    --bs-btn-active-bg: #b57fe6;
-    --bs-btn-active-border-color: #b57fe6;
+    --bs-btn-active-bg: #8ed2f2;
+    --bs-btn-active-border-color: var(--color-thread-black);
+    --bs-btn-disabled-bg: #d8f2ff;
+    --bs-btn-disabled-border-color: #6f7a82;
+    position: relative;
+    border-style: dashed;
+    border-width: 2px;
+    box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.42), 0 6px 0 rgba(16, 24, 32, 0.08);
     font-weight: 800;
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+    box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.46), 0 8px 0 rgba(16, 24, 32, 0.1);
+}
+
+.btn-outline-dark {
+    --bs-btn-color: var(--color-ink);
+    --bs-btn-border-color: var(--color-thread-black);
+    --bs-btn-hover-bg: var(--color-thread-blue);
+    --bs-btn-hover-border-color: var(--color-thread-black);
+    --bs-btn-hover-color: var(--color-ink);
+    border-style: dashed;
+    border-width: 2px;
+    box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.35);
 }
 
 .auth-body {
